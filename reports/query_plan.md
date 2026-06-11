@@ -1,0 +1,78 @@
+# Query Plan
+
+- Tổng số query: 2073
+- Tổng số class: 70
+- Số class cần bổ sung tên Trung: 70
+
+## Query count by class
+
+- `001` Bạc hà: 28 query
+- `002` Bách bộ: 40 query
+- `003` Bạch đồng nữ: 42 query
+- `004` Bạch hoa xà thiệt thảo: 24 query
+- `005` Bán hạ nam: 28 query
+- `006` Bố chính sâm: 28 query
+- `007` Bồ công anh: 38 query
+- `008` Cà gai leo: 34 query
+- `009` Cam thảo đất: 32 query
+- `010` Cỏ mần trầu: 28 query
+- `011` Cỏ nhọ nồi: 24 query
+- `012` Cỏ sữa lá nhỏ: 36 query
+- `013` Cỏ tranh: 32 query
+- `014` Cỏ xước: 32 query
+- `015` Cối xay: 32 query
+- `016` Cúc hoa: 30 query
+- `017` Cốt khí: 36 query
+- `018` Dành dành: 24 query
+- `019` Cúc tần: 30 query
+- `020` Dâu tằm: 34 query
+- `021` Địa hoàng: 26 query
+- `022` Địa liền: 32 query
+- `023` Diệp hạ châu: 28 query
+- `024` Đinh lăng: 22 query
+- `025` Đơn lá đỏ: 30 query
+- `026` Dừa cạn: 30 query
+- `027` Gai: 34 query
+- `028` Gừng: 29 query
+- `029` Hạ khô thảo: 22 query
+- `030` Hoắc hương: 22 query
+- `031` Húng chanh: 28 query
+- `032` Hương nhu tía: 26 query
+- `033` Huyết dụ: 34 query
+- `034` Hy thiêm: 40 query
+- `035` Ích mẫu: 31 query
+- `036` Ké đầu ngựa: 28 query
+- `037` Khổ sâm cho lá: 22 query
+- `038` Kim ngân: 27 query
+- `039` Kim tiền thảo: 28 query
+- `040` Kinh giới: 30 query
+- `041` Lá lốt: 28 query
+- `042` Mã đề: 32 query
+- `043` Mạch môn: 34 query
+- `044` Mần tưới: 28 query
+- `045` Mỏ quạ: 36 query
+- `046` Mơ tam thể: 36 query
+- `047` Náng: 37 query
+- `048` Ngải cứu: 32 query
+- `049` Nghệ: 35 query
+- `050` Ngũ gia bì chân chim: 21 query
+- `051` Nhân trần: 28 query
+- `052` Nhót: 28 query
+- `053` Ổi: 29 query
+- `054` Phèn đen: 32 query
+- `055` Quýt: 26 query
+- `056` Rau má: 28 query
+- `057` Râu mèo: 24 query
+- `058` Rau sam: 28 query
+- `059` Sả: 29 query
+- `060` Sài đất: 22 query
+- `061` Sắn dây: 30 query
+- `062` Sim: 26 query
+- `063` Thiên môn đông: 28 query
+- `064` Tía tô: 24 query
+- `065` Trắc bách diệp: 27 query
+- `066` Trinh nữ hoàng cung: 28 query
+- `067` Xạ can: 26 query
+- `068` Xích đồng nam: 21 query
+- `069` Xuyên tâm liên: 34 query
+- `070` Ý dĩ: 35 query

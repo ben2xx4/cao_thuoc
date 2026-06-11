@@ -1,0 +1,17 @@
+freshness_status,visual_filter_status,source_type,count
+dried_or_specimen,passed,gbif,1
+dried_or_specimen,uncertain,openverse,11
+fresh_likely,passed,gbif,1130
+fresh_likely,passed,inaturalist,228
+fresh_likely,passed,openverse,26
+fresh_likely,passed,wikimedia,1
+fresh_likely,uncertain,gbif,394
+fresh_likely,uncertain,inaturalist,225
+fresh_likely,uncertain,openverse,63
+fresh_likely,uncertain,wikimedia,3
+uncertain,passed,gbif,86
+uncertain,passed,inaturalist,51
+uncertain,passed,wikimedia,3
+uncertain,uncertain,gbif,13
+uncertain,uncertain,inaturalist,44
+uncertain,uncertain,wikimedia,3

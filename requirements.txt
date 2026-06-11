@@ -1,0 +1,17 @@
+beautifulsoup4>=4.12.3
+imagehash>=4.3.1
+numpy>=1.26.4
+opencv-python>=4.10.0.84
+pandas>=2.2.2
+Pillow>=10.4.0
+PyYAML>=6.0.2
+requests>=2.32.3
+scikit-learn>=1.5.1
+streamlit>=1.37.1
+timm>=1.0.8
+torch>=2.4.0
+torchvision>=0.19.0
+tqdm>=4.66.5
+pytest>=8.3.2
+python-dotenv>=1.0.1
+matplotlib>=3.9.2

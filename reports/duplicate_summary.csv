@@ -1,0 +1,6 @@
+duplicate_status,duplicate_method,count
+duplicate_kept,,4
+duplicate_removed,phash,1
+duplicate_removed,sha256,3
+duplicate_review,whash,19
+unique,,2255

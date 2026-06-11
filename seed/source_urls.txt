@@ -1,0 +1,5 @@
+# Nguồn nhãn chuẩn cho 70 cây thuốc YHCT
+# Chỉ dùng để trích xuất/kiểm tra tên cây, tên khác, tên khoa học, họ thực vật, công dụng.
+# Không tự động crawl/tái phân phối ảnh từ các trang này nếu chưa xác minh license.
+https://tracuuduoclieu.vn/danh-luc-70-cay-thuoc-su-dung-trong-co-so-kham-benh-chua-benh-bang-y-hoc-co-truyen.html
+https://tracuuduoclieu.vn/danh-luc-70-cay-thuoc-su-dung-trong-co-so-kham-benh-chua-benh-bang-y-hoc-co-truyen-p2.html

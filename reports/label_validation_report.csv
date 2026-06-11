@@ -1,0 +1,12 @@
+class_id,field,seed_value,source_value,status,message
+003,ten_khoa_hoc,NEEDS_REVIEW_FROM_SOURCE,Stemona tuberosa Lour.,warning,Tên khoa học seed/source khác nhau.
+009,ten_khoa_hoc,Scoparia dulcis L.,Scoparia duicis L.,warning,Tên khoa học seed/source khác nhau.
+024,ten_khoa_hoc,Polyscias fruticosa (L.) Harms,Polyscias ịrmicosa (L.) Harms,warning,Tên khoa học seed/source khác nhau.
+027,ten_khoa_hoc,Boehmeria nivea (L.) Gaudich.,Boehmeria nivera (L.) Gaudich.,warning,Tên khoa học seed/source khác nhau.
+032,ten_khoa_hoc,Ocimum tenuiflorum L.,Ocimum tenuiﬂorum L.,warning,Tên khoa học seed/source khác nhau.
+040,ten_khoa_hoc,Elsholtzia ciliata (Thunb.) Hyland.,Elsholtzia ciliata ( Thunb.) Hyland.,warning,Tên khoa học seed/source khác nhau.
+050,ho_thuc_vat,,,info,Thiếu họ thực vật từ source.
+053,ten_khoa_hoc,Psidium guajava L.,Psidium guyjava L.,warning,Tên khoa học seed/source khác nhau.
+056,ten_khoa_hoc,Centella asiatica (L.) Urb.,Centella asiati ca (L.) Urb.,warning,Tên khoa học seed/source khác nhau.
+068,ho_thuc_vat,,,info,Thiếu họ thực vật từ source.
+"002,003",ten_khoa_hoc,Stemona tuberosa Lour.,Stemona tuberosa Lour.,warning,Tên khoa học xuất hiện ở nhiều class.

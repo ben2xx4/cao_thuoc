@@ -1,0 +1,71 @@
+class_id,ten_viet,ten_khoa_hoc,missing_chinese_name,missing_english_name,missing_synonym,recommended_manual_check
+001,Bạc hà,Mentha arvensis L.,true,true,false,true
+002,Bách bộ,Stemona tuberosa Lour.,true,true,false,true
+003,Bạch đồng nữ,Stemona tuberosa Lour.,true,true,false,true
+004,Bạch hoa xà thiệt thảo,Hedyotis diffusa Willd.,true,true,false,true
+005,Bán hạ nam,Typhonium flagelliforme (Lodd.) Blume,true,true,false,true
+006,Bố chính sâm,Abelmoschus sagittifolius (Kurz) Merr.,true,true,false,true
+007,Bồ công anh,Lactuca indica L.,true,true,false,true
+008,Cà gai leo,Solanum hainanense Hance,true,true,false,true
+009,Cam thảo đất,Scoparia dulcis L.,true,true,false,true
+010,Cỏ mần trầu,Eleusine indica (L.) Gaertn.,true,true,false,true
+011,Cỏ nhọ nồi,Eclipta prostrata (L.) L.,true,true,false,true
+012,Cỏ sữa lá nhỏ,Euphorbia thymifolia L.,true,true,false,true
+013,Cỏ tranh,Imperata cylindrica (L.) Raeusch.,true,true,false,true
+014,Cỏ xước,Achyranthes aspera L.,true,true,false,true
+015,Cối xay,Abutilon indicum (L.) Sweet,true,true,false,true
+016,Cúc hoa,Chrysanthemum sinense Sabine,true,true,false,true
+017,Cốt khí,Reynoutria japonica Houtt.,true,true,false,true
+018,Dành dành,Gardenia augusta (L.) Merr.,true,true,false,true
+019,Cúc tần,Pluchea indica (L.) Less.,true,true,false,true
+020,Dâu tằm,Morus alba L.,true,true,false,true
+021,Địa hoàng,Rehmannia glutinosa (Gaertn.) Libosch. ex Steud.,true,true,false,true
+022,Địa liền,Kaempferia galanga L.,true,true,false,true
+023,Diệp hạ châu,Phyllanthus urinaria L.,true,true,false,true
+024,Đinh lăng,Polyscias fruticosa (L.) Harms,true,true,true,true
+025,Đơn lá đỏ,Excoecaria cochinchinensis Lour.,true,true,false,true
+026,Dừa cạn,Catharanthus roseus (L.) G. Don,true,true,false,true
+027,Gai,Boehmeria nivea (L.) Gaudich.,true,true,false,true
+028,Gừng,Zingiber officinale Roscoe,true,true,false,true
+029,Hạ khô thảo,Prunella vulgaris L.,true,true,true,true
+030,Hoắc hương,Pogostemon cablin (Blanco) Benth.,true,true,true,true
+031,Húng chanh,Plectranthus amboinicus (Lour.) Spreng.,true,true,false,true
+032,Hương nhu tía,Ocimum tenuiflorum L.,true,true,false,true
+033,Huyết dụ,Cordyline fruticosa (L.) Goepp,true,true,false,true
+034,Hy thiêm,Siegesbeckia orientalis L.,true,true,false,true
+035,Ích mẫu,Leonurus japonicus Houtt.,true,true,false,true
+036,Ké đầu ngựa,Xanthium strumarium L.,true,true,false,true
+037,Khổ sâm cho lá,Croton tonkinensis Gagnep.,true,true,true,true
+038,Kim ngân,Lonicera japonica Thunb.,true,true,false,true
+039,Kim tiền thảo,Desmodium styracifolium (Osb.) Merr.,true,true,false,true
+040,Kinh giới,Elsholtzia ciliata (Thunb.) Hyland.,true,true,false,true
+041,Lá lốt,Piper lolot DC.,true,true,false,true
+042,Mã đề,Plantago major L.,true,true,false,true
+043,Mạch môn,Ophiopogon japonicus (L.f.) Ker-Gawl.,true,true,false,true
+044,Mần tưới,Eupatorium fortunei Turcz,true,true,false,true
+045,Mỏ quạ,Cudrania cochinchinensis L.,true,true,false,true
+046,Mơ tam thể,Paederia foetida L.,true,true,false,true
+047,Náng,Crinum asiaticum L.,true,true,false,true
+048,Ngải cứu,Artemisia vulgaris L.,true,true,false,true
+049,Nghệ,Curcuma longa L.,true,true,false,true
+050,Ngũ gia bì chân chim,Schefflera heptaphylla (L.) Frodin,true,true,true,true
+051,Nhân trần,Adenosma caeruleum R. Br.,true,true,false,true
+052,Nhót,Elaeagnus latifolia L.,true,true,false,true
+053,Ổi,Psidium guajava L.,true,true,false,true
+054,Phèn đen,Phyllanthus reticulatus Poir.,true,true,false,true
+055,Quýt,Citrus reticulata Blanco,true,true,false,true
+056,Rau má,Centella asiatica (L.) Urb.,true,true,false,true
+057,Râu mèo,Orthosiphon spiralis (Lour.) Merr.,true,true,false,true
+058,Rau sam,Portulaca oleracea L.,true,true,false,true
+059,Sả,Cymbopogon citratus (DC) Stapf.,true,true,false,true
+060,Sài đất,Wedelia chinensis (Osbeck) Merr,true,true,true,true
+061,Sắn dây,Pueraria montana (Lour.) Merr.,true,true,false,true
+062,Sim,Rhodomyrtus tomentosa (Ait.) Hassk.,true,true,false,true
+063,Thiên môn đông,Asparagus cochinchinensis (Lour.) Merr.,true,true,false,true
+064,Tía tô,Perilla frutescens (L.) Britt,true,true,false,true
+065,Trắc bách diệp,Platycladus orientalis (L.) Franco,true,true,false,true
+066,Trinh nữ hoàng cung,Crinum latifolium L.,true,true,false,true
+067,Xạ can,Belamcanda chinensis (L.) DC.,true,true,false,true
+068,Xích đồng nam,Clerodendrum japonicum (Thunb.) Sweet,true,true,true,true
+069,Xuyên tâm liên,Andrographis paniculata (Burm.f.) Wall. ex Nees.,true,true,false,true
+070,Ý dĩ,Coix lachryma-jobi L.,true,true,false,true

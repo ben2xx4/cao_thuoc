@@ -1,0 +1,109 @@
+# Cấu hình mẫu cho pipeline crawl-only 70 cây thuốc YHCT
+project_name: "70_medicinal_plants_crawl_only"
+random_seed: 42
+
+paths:
+  label_seed: "seed/70_plants_seed.csv"
+  source_urls: "seed/source_urls.txt"
+  label_map: "data/label_map.csv"
+  crawl_queries: "data/crawl_queries.csv"
+  multilingual_queries: "data/multilingual_queries.csv"
+  metadata: "data/metadata.csv"
+  metadata_raw: "data/metadata_raw.csv"
+  metadata_cleaned: "data/metadata_cleaned.csv"
+  metadata_reviewed: "data/metadata_reviewed.csv"
+  metadata_final: "data/metadata_final.csv"
+  review_manifest: "data/review_manifest.csv"
+  raw_crawled: "data/raw_crawled"
+  raw_noncommercial: "data/raw_noncommercial"
+  raw_manual: "data/raw_manual"
+  reviewed_pending: "data/reviewed/pending"
+  quarantine_quality: "data/quarantine/quality"
+  quarantine_duplicates: "data/quarantine/duplicates"
+  quarantine_license_unknown: "data/quarantine/license_unknown"
+  dataset_root: "dataset"
+  reports: "reports"
+  logs: "logs"
+  source_cache: "reports/source_cache"
+  crawl_state: "data/crawl_state.json"
+  crawl_progress: "reports/crawl_progress.csv"
+
+crawl:
+  target_images_per_class: 200
+  target_raw_per_class: 2000
+  batch_size_per_class: 100
+  max_per_run: 1000
+  min_images_per_class: 80
+  user_agent: "70MedicinalPlantDatasetBuilder/1.0 (research use; contact: your-email@example.com)"
+  timeout_seconds: 20
+  retries: 3
+  max_retries: 3
+  backoff_factor: 0.5
+  sleep_seconds: 1.0
+  sleep_seconds_between_requests: 1.0
+  round_robin: true
+  resume: true
+  save_original_metadata: true
+  max_candidates_per_query: 20
+  allowed_licenses:
+    - CC0
+    - CC-BY
+    - CC-BY-SA
+    - CC BY
+    - CC BY-SA
+  separate_noncommercial: true
+  country_priority:
+    - VN
+    - CN
+    - TW
+    - JP
+    - KR
+    - TH
+    - LA
+    - KH
+    - MM
+    - IN
+  source_quota_per_class:
+    gbif: 900
+    inaturalist: 700
+    wikimedia: 300
+    other_metadata_only: 100
+
+sources:
+  wikimedia:
+    enabled: true
+    limit_per_class: 60
+  gbif:
+    enabled: true
+    limit_per_class: 80
+  inaturalist:
+    enabled: true
+    limit_per_class: 80
+  china_sources:
+    enabled: false
+    metadata_only: true
+    no_download_without_license: true
+    source_type: "other_metadata_only"
+    sources:
+      - name: "PPBC"
+        source_url: "https://www.ppbc.cn/about"
+        note: "License/download terms are not clearly machine-readable; metadata-only preflight unless reviewed manually."
+      - name: "OPIA"
+        source_url: "https://ngdc.cncb.ac.cn/opia/"
+        note: "Academic-use-only source. Keep metadata-only unless a separate noncommercial workflow is explicitly approved."
+
+quality:
+  min_width: 300
+  min_height: 300
+  blur_laplacian_threshold: 60.0
+  max_aspect_ratio: 4.0
+  allow_dried_medicine: false
+
+checks:
+  phash_distance_threshold: 6
+  exact_hash_duplicate: true
+
+split:
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15

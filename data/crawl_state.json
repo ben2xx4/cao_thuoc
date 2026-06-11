@@ -1,0 +1,429 @@
+{
+  "updated_at": "2026-05-29T13:48:51+00:00",
+  "raw_rows": 7882,
+  "downloaded_rows": 7366,
+  "skipped_rows": 516,
+  "classes": [
+    {
+      "class_id": "001",
+      "folder_name": "001_Bac_ha",
+      "count": 101
+    },
+    {
+      "class_id": "002",
+      "folder_name": "002_Bach_bo",
+      "count": 100
+    },
+    {
+      "class_id": "003",
+      "folder_name": "003_Bach_dong_nu",
+      "count": 207
+    },
+    {
+      "class_id": "004",
+      "folder_name": "004_Bach_hoa_xa_thiet_thao",
+      "count": 90
+    },
+    {
+      "class_id": "005",
+      "folder_name": "005_Ban_ha_nam",
+      "count": 96
+    },
+    {
+      "class_id": "006",
+      "folder_name": "006_Bo_chinh_sam",
+      "count": 100
+    },
+    {
+      "class_id": "007",
+      "folder_name": "007_Bo_cong_anh",
+      "count": 100
+    },
+    {
+      "class_id": "008",
+      "folder_name": "008_Ca_gai_leo",
+      "count": 100
+    },
+    {
+      "class_id": "009",
+      "folder_name": "009_Cam_thao_dat",
+      "count": 100
+    },
+    {
+      "class_id": "010",
+      "folder_name": "010_Co_man_trau",
+      "count": 100
+    },
+    {
+      "class_id": "011",
+      "folder_name": "011_Co_nho_noi",
+      "count": 100
+    },
+    {
+      "class_id": "012",
+      "folder_name": "012_Co_sua_la_nho",
+      "count": 100
+    },
+    {
+      "class_id": "013",
+      "folder_name": "013_Co_tranh",
+      "count": 100
+    },
+    {
+      "class_id": "014",
+      "folder_name": "014_Co_xuoc",
+      "count": 100
+    },
+    {
+      "class_id": "015",
+      "folder_name": "015_Coi_xay",
+      "count": 100
+    },
+    {
+      "class_id": "016",
+      "folder_name": "016_Cuc_hoa",
+      "count": 100
+    },
+    {
+      "class_id": "017",
+      "folder_name": "017_Cot_khi",
+      "count": 100
+    },
+    {
+      "class_id": "018",
+      "folder_name": "018_Danh_danh",
+      "count": 100
+    },
+    {
+      "class_id": "019",
+      "folder_name": "019_Cuc_tan",
+      "count": 100
+    },
+    {
+      "class_id": "020",
+      "folder_name": "020_Dau_tam",
+      "count": 100
+    },
+    {
+      "class_id": "021",
+      "folder_name": "021_Dia_hoang",
+      "count": 100
+    },
+    {
+      "class_id": "022",
+      "folder_name": "022_Dia_lien",
+      "count": 115
+    },
+    {
+      "class_id": "023",
+      "folder_name": "023_Diep_ha_chau",
+      "count": 94
+    },
+    {
+      "class_id": "024",
+      "folder_name": "024_Dinh_lang",
+      "count": 92
+    },
+    {
+      "class_id": "025",
+      "folder_name": "025_Don_la_do",
+      "count": 90
+    },
+    {
+      "class_id": "026",
+      "folder_name": "026_Dua_can",
+      "count": 90
+    },
+    {
+      "class_id": "027",
+      "folder_name": "027_Gai",
+      "count": 90
+    },
+    {
+      "class_id": "028",
+      "folder_name": "028_Gung",
+      "count": 120
+    },
+    {
+      "class_id": "029",
+      "folder_name": "029_Ha_kho_thao",
+      "count": 90
+    },
+    {
+      "class_id": "030",
+      "folder_name": "030_Hoac_huong",
+      "count": 108
+    },
+    {
+      "class_id": "031",
+      "folder_name": "031_Hung_chanh",
+      "count": 90
+    },
+    {
+      "class_id": "032",
+      "folder_name": "032_Huong_nhu_tia",
+      "count": 90
+    },
+    {
+      "class_id": "033",
+      "folder_name": "033_Huyet_du",
+      "count": 90
+    },
+    {
+      "class_id": "034",
+      "folder_name": "034_Hy_thiem",
+      "count": 90
+    },
+    {
+      "class_id": "035",
+      "folder_name": "035_Ich_mau",
+      "count": 90
+    },
+    {
+      "class_id": "036",
+      "folder_name": "036_Ke_dau_ngua",
+      "count": 90
+    },
+    {
+      "class_id": "038",
+      "folder_name": "038_Kim_ngan",
+      "count": 90
+    },
+    {
+      "class_id": "040",
+      "folder_name": "040_Kinh_gioi",
+      "count": 90
+    },
+    {
+      "class_id": "041",
+      "folder_name": "041_La_lot",
+      "count": 120
+    },
+    {
+      "class_id": "042",
+      "folder_name": "042_Ma_de",
+      "count": 139
+    },
+    {
+      "class_id": "043",
+      "folder_name": "043_Mach_mon",
+      "count": 122
+    },
+    {
+      "class_id": "044",
+      "folder_name": "044_Man_tuoi",
+      "count": 131
+    },
+    {
+      "class_id": "045",
+      "folder_name": "045_Mo_qua",
+      "count": 144
+    },
+    {
+      "class_id": "046",
+      "folder_name": "046_Mo_tam_the",
+      "count": 141
+    },
+    {
+      "class_id": "047",
+      "folder_name": "047_Nang",
+      "count": 145
+    },
+    {
+      "class_id": "048",
+      "folder_name": "048_Ngai_cuu",
+      "count": 119
+    },
+    {
+      "class_id": "049",
+      "folder_name": "049_Nghe",
+      "count": 221
+    },
+    {
+      "class_id": "050",
+      "folder_name": "050_Ngu_gia_bi_chan_chim",
+      "count": 142
+    },
+    {
+      "class_id": "051",
+      "folder_name": "051_Nhan_tran",
+      "count": 120
+    },
+    {
+      "class_id": "052",
+      "folder_name": "052_Nhot",
+      "count": 95
+    },
+    {
+      "class_id": "053",
+      "folder_name": "053_Oi",
+      "count": 140
+    },
+    {
+      "class_id": "054",
+      "folder_name": "054_Phen_den",
+      "count": 145
+    },
+    {
+      "class_id": "055",
+      "folder_name": "055_Quyt",
+      "count": 113
+    },
+    {
+      "class_id": "056",
+      "folder_name": "056_Rau_ma",
+      "count": 138
+    },
+    {
+      "class_id": "057",
+      "folder_name": "057_Rau_meo",
+      "count": 140
+    },
+    {
+      "class_id": "058",
+      "folder_name": "058_Rau_sam",
+      "count": 160
+    },
+    {
+      "class_id": "059",
+      "folder_name": "059_Sa",
+      "count": 139
+    },
+    {
+      "class_id": "060",
+      "folder_name": "060_Sai_dat",
+      "count": 133
+    },
+    {
+      "class_id": "061",
+      "folder_name": "061_San_day",
+      "count": 132
+    },
+    {
+      "class_id": "062",
+      "folder_name": "062_Sim",
+      "count": 136
+    },
+    {
+      "class_id": "063",
+      "folder_name": "063_Thien_mon_dong",
+      "count": 122
+    },
+    {
+      "class_id": "064",
+      "folder_name": "064_Tia_to",
+      "count": 127
+    },
+    {
+      "class_id": "065",
+      "folder_name": "065_Trac_bach_diep",
+      "count": 139
+    },
+    {
+      "class_id": "066",
+      "folder_name": "066_Trinh_nu_hoang_cung",
+      "count": 111
+    },
+    {
+      "class_id": "067",
+      "folder_name": "067_Xa_can",
+      "count": 120
+    },
+    {
+      "class_id": "068",
+      "folder_name": "068_Xich_dong_nam",
+      "count": 120
+    },
+    {
+      "class_id": "069",
+      "folder_name": "069_Xuyen_tam_lien",
+      "count": 206
+    },
+    {
+      "class_id": "070",
+      "folder_name": "070_Y_di",
+      "count": 119
+    }
+  ],
+  "sources": [
+    {
+      "source_type": "gbif",
+      "reuse_status": "",
+      "count": 20
+    },
+    {
+      "source_type": "gbif",
+      "reuse_status": "allowed",
+      "count": 888
+    },
+    {
+      "source_type": "gbif",
+      "reuse_status": "noncommercial",
+      "count": 5543
+    },
+    {
+      "source_type": "gbif",
+      "reuse_status": "restricted",
+      "count": 18
+    },
+    {
+      "source_type": "inaturalist",
+      "reuse_status": "allowed",
+      "count": 51
+    },
+    {
+      "source_type": "inaturalist",
+      "reuse_status": "noncommercial",
+      "count": 375
+    },
+    {
+      "source_type": "inaturalist",
+      "reuse_status": "restricted",
+      "count": 305
+    },
+    {
+      "source_type": "openverse",
+      "reuse_status": "allowed",
+      "count": 179
+    },
+    {
+      "source_type": "openverse",
+      "reuse_status": "noncommercial",
+      "count": 298
+    },
+    {
+      "source_type": "openverse",
+      "reuse_status": "restricted",
+      "count": 192
+    },
+    {
+      "source_type": "wikimedia",
+      "reuse_status": "allowed",
+      "count": 12
+    },
+    {
+      "source_type": "wikimedia",
+      "reuse_status": "restricted",
+      "count": 1
+    }
+  ],
+  "reuse_status": [
+    {
+      "reuse_status": "",
+      "count": 20
+    },
+    {
+      "reuse_status": "allowed",
+      "count": 1130
+    },
+    {
+      "reuse_status": "noncommercial",
+      "count": 6216
+    },
+    {
+      "reuse_status": "restricted",
+      "count": 516
+    }
+  ],
+  "progress_events": 7883
+}

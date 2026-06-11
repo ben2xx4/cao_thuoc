@@ -1,0 +1,189 @@
+project_name: "70_medicinal_plants_crawl_only"
+random_seed: 42
+
+paths:
+  label_seed: "seed/70_plants_seed.csv"
+  source_urls: "seed/source_urls.txt"
+  label_map: "data/label_map.csv"
+  crawl_queries: "data/crawl_queries.csv"
+  multilingual_queries: "data/multilingual_queries.csv"
+  crawl_targets: "data/crawl_targets.csv"
+  query_enrichment_needed: "data/query_enrichment_needed.csv"
+  metadata: "data/metadata.csv"
+  metadata_raw: "data/metadata_raw.csv"
+  metadata_cleaned: "data/metadata_cleaned.csv"
+  metadata_freshness: "data/metadata_freshness.csv"
+  metadata_reviewed: "data/metadata_reviewed.csv"
+  metadata_final: "data/metadata_final.csv"
+  review_manifest: "data/review_manifest.csv"
+  raw_crawled: "data/raw_crawled"
+  raw_noncommercial: "data/raw_noncommercial"
+  raw_manual: "data/raw_manual"
+  reviewed_pending: "data/reviewed/pending"
+  quarantine_quality: "data/quarantine/quality"
+  quarantine_freshness: "data/quarantine/freshness"
+  quarantine_duplicates: "data/quarantine/duplicates"
+  quarantine_license_unknown: "data/quarantine/license_unknown"
+  dataset_root: "dataset"
+  reports: "reports"
+  logs: "logs"
+  source_cache: "reports/source_cache"
+  crawl_state: "data/crawl_state.json"
+  crawl_progress: "reports/crawl_progress.csv"
+  crawl_targets_plan: "reports/crawl_targets_plan.md"
+  large_scale_crawl_strategy: "reports/large_scale_crawl_strategy.md"
+
+dataset_goal:
+  target_final_per_class: 1000
+  raw_multiplier: 3.0
+  min_review_accept_rate: 0.40
+  stop_when_final_reaches_target: true
+
+crawl:
+  target_images_per_class: 200
+  target_raw_per_class: 3000
+  batch_size_per_class: 100
+  max_per_run: 1000
+  min_images_per_class: 80
+  user_agent: "${DATASET_BUILDER_USER_AGENT:-MedicinalPlantCrawler/0.1 contact: YOUR_EMAIL_HERE}"
+  timeout_seconds: 20
+  image_download_timeout_seconds: 12
+  max_host_failures: 12
+  retries: 3
+  max_retries: 3
+  backoff_factor: 0.5
+  sleep_seconds: 1.0
+  sleep_seconds_between_requests: 1.0
+  preflight_sleep_seconds: 0.2
+  round_robin: true
+  resume: true
+  save_original_metadata: true
+  max_candidates_per_query: 20
+  max_images_per_observation: 3
+  allowed_licenses:
+    - CC0
+    - CC-BY
+    - CC-BY-SA
+    - CC BY
+    - CC BY-SA
+  separate_noncommercial: true
+  country_priority:
+    - VN
+    - CN
+    - TW
+    - JP
+    - KR
+    - TH
+    - LA
+    - KH
+    - MM
+    - IN
+  source_quota_per_class:
+    gbif: 1000
+    inaturalist: 1200
+    wikimedia: 200
+    flickr: 500
+    openverse: 400
+    eol: 200
+    other_metadata_only: 100
+
+sources:
+  wikimedia:
+    enabled: true
+    limit_per_class: 60
+    sleep_seconds: 1.0
+  gbif:
+    enabled: true
+    limit_per_class: 80
+    sleep_seconds: 1.0
+  inaturalist:
+    enabled: true
+    limit_per_class: 80
+    sleep_seconds: 1.0
+  flickr:
+    enabled: false
+    limit_per_class: 80
+    sleep_seconds: 1.0
+    requires_api_key: true
+  openverse:
+    enabled: true
+    limit_per_class: 60
+    sleep_seconds: 0.5
+  eol:
+    enabled: false
+    limit_per_class: 40
+    sleep_seconds: 0.5
+  china_sources:
+    enabled: false
+    metadata_only: true
+    no_download_without_license: true
+    source_type: "other_metadata_only"
+    sources:
+      - name: "PPBC"
+        source_url: "https://www.ppbc.cn/about"
+        note: "License/download terms are not clearly machine-readable; metadata-only preflight unless reviewed manually."
+      - name: "OPIA"
+        source_url: "https://ngdc.cncb.ac.cn/opia/"
+        note: "Academic-use-only source. Keep metadata-only unless a separate noncommercial workflow is explicitly approved."
+  manual:
+    enabled: true
+
+quality:
+  min_width: 300
+  min_height: 300
+  blur_laplacian_threshold: 60.0
+  max_aspect_ratio: 4.0
+  min_brightness: 18.0
+  max_brightness: 240.0
+  monochrome_std_threshold: 5.0
+  allow_dried_medicine: false
+
+freshness_filter:
+  enabled: true
+  reject_dried_keywords: true
+  reject_gbif_preserved_specimen: true
+  reject_herbarium_like_images: true
+  send_uncertain_to_review: true
+  copy_rejected_to_quarantine: true
+  strong_reject_score: 0.25
+  strong_accept_score: 0.75
+
+checks:
+  phash_distance_threshold: 6
+  exact_hash_duplicate: true
+
+dedup:
+  exact_sha256: true
+  source_id: true
+  phash: true
+  dhash: true
+  whash: true
+  embedding_dedup: false
+  hash_remove_threshold: 4
+  hash_review_threshold: 8
+  embedding_review_threshold: 0.985
+  embedding_remove_threshold: 0.995
+
+diversity:
+  max_ratio_per_source: 0.60
+  max_images_per_author_per_class: 80
+  max_images_per_observation: 3
+
+api_keys:
+  flickr_env: "FLICKR_API_KEY"
+
+split:
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  allow_noncommercial: false
+  allow_uncertain_freshness: false
+
+review:
+  allowed_statuses:
+    - pending
+    - accepted
+    - rejected
+    - uncertain
+    - need_expert_review
+  default_plant_part: "unknown"
